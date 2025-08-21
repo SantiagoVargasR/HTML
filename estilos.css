@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 25px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+h2 {
+    font : bold 18px sans-serif;
+}
+
+header,section,footer,aside,nav,article, hgroup {
+    
+    display: block
+}
+
+body {
+    text-align: center;
+}
+
+article {
+    border: 1px solid black;
+    background: rgb(254, 255, 194);
+    margin: 5px 0px;
+    padding: 10px;
+    text-align: center;
+}
+
+article footer {
+    text-align: right;
+    margin-top: 20px;
+    border: 10px;
+}
+
+time {
+color: rgb(198, 202, 185);
+text-align: center;
+}
+
+
+.agrupar {
+    margin: 15px auto;
+    width: 1200px;
+    border: 1px solid black;
+}
+
+.header {
+    background: rgb(254, 255, 194);
+    border: 1px solid rgb(53, 0, 0);
+    padding: 20px;
+    text-align: left;
+}
+
+
+.menu {
+    background: rgb(255, 222, 222);
+    padding: 5px 30px ;
+    text-align: left;
+}
+
+.menu li {
+    list-style: none;
+    padding: 5px;
+    font: bold 14px verdana;
+    display: inline-block
+}
+
+.seccion {
+    margin: 20px;
+    text-align: left;
+    width: 800px;
+    float: left;
+
+}
+
+.columna {
+    width: 350px;
+    float:left;
+    margin: 20px 0;
+}
+
+.columna blockquote{
+    border: 1px solid black;
+    padding: 40px;
+    background: rgb(254, 255, 194);
+    margin-top: 20px;
+}
+
+.pie {
+    clear: both;
+    padding: 20px;
+    background: #3f5053;
+    color: white;
+}
+
+
+img {
+    width: 200px;
+    display: block;
+    margin: 20px auto;
+}
